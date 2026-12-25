@@ -13,7 +13,9 @@ private:
 public:
     void rotate(vector<int>& nums, int k) {
        int n=nums.size();
-       if(n<2) return;
+       if(n<2){
+            return;
+       }
        k=k%n;
        if(k==0) return;
 
