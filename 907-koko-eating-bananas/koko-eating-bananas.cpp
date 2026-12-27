@@ -1,9 +1,10 @@
 class Solution {
 private:
     long long time_required(vector<int>& piles, int hours) {
+        int n = piles.size();
         long long time = 0;
-        for (int i = 0; i < piles.size(); i++) {
-            time += (long long)(piles[i] + hours - 1) / hours;
+        for (int i = 0; i < n; i++) {
+            time += ceil((double)(piles[i]) / (double)hours);
         }
         return time;
     }
