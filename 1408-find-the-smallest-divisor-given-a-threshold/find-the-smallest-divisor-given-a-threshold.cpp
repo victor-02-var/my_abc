@@ -2,7 +2,7 @@ class Solution {
 
 private:
     int sum_divisor(vector<int>& nums,int divisior){
-        long long sum=0;
+        int sum=0;
         int n=nums.size();
         for(int i=0;i<n;i++){
             sum=sum+ceil((double)(nums[i])/(double) (divisior));
