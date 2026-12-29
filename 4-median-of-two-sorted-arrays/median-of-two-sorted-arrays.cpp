@@ -13,7 +13,7 @@ public:
         int n=n1+n2;
 
         while(low<=high){
-            int mid1=(low+high)/2;
+            int mid1=low+(high-low)/2;
             int mid2=left-mid1;
             int l1=INT_MIN;
             int l2=INT_MIN;
